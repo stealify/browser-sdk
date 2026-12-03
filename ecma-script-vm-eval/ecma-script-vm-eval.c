@@ -2198,6 +2198,7 @@ B8gEsVm *b8g_es_create(void) {
     obj_set(vm, lo_obj, "clockNs", val_native(native_sys_clock_ns));
     obj_set(vm, lo_obj, "fs", val_obj(fs_obj));
     obj_set(vm, lo_obj, "load", val_native(native_stealify_modules_load));
+    obj_set(vm, lo_obj, "loadModule", val_native(native_stealify_modules_load));
     env_define(vm, vm->global_env, "lo", val_obj(lo_obj), true);
 
     /* host (high-level OCap host surface) */
